@@ -13,6 +13,7 @@
 
 # Code coverage profiles and other test artifacts
 *.out
+coverage
 coverage.*
 *.coverprofile
 profile.cov
@@ -28,5 +29,6 @@ go.work.sum
 .env
 
 # Editor/IDE
-# .idea/
-# .vscode/
+.idea
+.vscode
+git commit -m "feat: add oscillator volitility and momentum indicators"
